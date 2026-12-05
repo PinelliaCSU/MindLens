@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="见异 MindLens 公网实录。跟随毕业案例切换条件，核对知乎依据，再尝试一次实时提问。">
+  <link rel="icon" href="icon.png">
+  <title>见异 MindLens · 演示视频</title>
+  <style>
+    * {box-sizing:border-box}
+    :root {color-scheme:light;font-family:"Segoe UI","Microsoft YaHei",sans-serif;color:#16232c;background:#f7f8f5}
+    body {max-width:1080px;margin:auto;padding:26px clamp(16px,4vw,44px) 48px}
+    header,nav,.details {display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+    header {justify-content:space-between;padding-bottom:18px;border-bottom:1px solid #d8dfdc}
+    .brand {display:flex;align-items:center;gap:10px;font-size:19px;font-weight:700}
+    .brand img {width:34px;border-radius:8px}
+    a {color:#204fc4;text-decoration-thickness:1px;text-underline-offset:4px}
+    nav a {font-weight:600}
+    h1 {font-size:clamp(26px,4.4vw,43px);letter-spacing:-.045em;margin:28px 0 6px}
+    p {line-height:1.65;margin:6px 0 17px}
+    video {display:block;width:100%;height:auto;aspect-ratio:16/9;background:#172632;border-radius:10px}
+    .details {margin:15px 0 26px;justify-content:space-between;font-size:15px;color:#53616a}
+    footer {line-height:1.8;border-top:1px solid #d8dfdc;padding-top:18px}
+    a:focus-visible,video:focus-visible {outline:3px solid #204fc4;outline-offset:4px}
+    @media(max-width:540px){body{padding-top:18px}header {align-items:flex-start;gap:12px}nav{gap:14px}.details{align-items:flex-start;gap:8px}h1{margin-top:23px}}
+  </style>
+</head>
+<body>
+  <header>
+    <span class="brand"><img src="icon.png" alt="">见异 MindLens</span>
+    <nav aria-label="项目入口"><a href="https://modelscope.cn/studios/pinelliaZH/mindlens-coderunzh-47e657">体验工作台</a><a href="https://github.com/PinelliaCSU/MindLens">GitHub 仓库</a></nav>
+  </header>
+  <main>
+    <h1>改一个条件，再看一条建议</h1>
+    <p>从毕业生手里的一份录用机会出发，跟随真实案例回放核对建议。随后在公开站输入通勤选车问题，查看本次实时检索得到的材料。</p>
+    <video controls playsinline preload="metadata" width="1600" height="900" poster="cover.png" aria-label="见异 MindLens 演示，含中文配音与画内字幕">
+      <source src="release/demo.mp4" type="video/mp4">
+      <a href="release/demo.mp4">下载视频</a>
+    </video>
+    <div class="details"><span>1 分 36 秒 · 中文配音与字幕 · 2026 年 12 月 5 日</span><nav aria-label="视频文件"><a href="release/demo.mp4" download="MindLens-demo.mp4">下载 MP4</a><a href="release/demo.srt" download="MindLens-demo.srt">下载字幕</a></nav></div>
+  </main>
+  <footer>想核对片中两位答主的经验？<a href="https://github.com/PinelliaCSU/MindLens/blob/main/submission/project-introduction.md">阅读项目介绍与来源</a></footer>
+</body>
+</html>
