@@ -4,6 +4,7 @@
 
 1. 选择队伍 CodeRunZH、赛道「AI × 知识与探索」，参照[提交字段](submission-fields.txt)填写项目资料。
 2. 体验载体选择网页，填写[已通过无登录、无代理体验验收的魔搭链接](https://modelscope.cn/studios/pinelliaZH/mindlens-coderunzh-47e657)。
-3. 上传[产品说明计划书](product-plan.pdf)，核对本人声明并提交。
+3. 上传[产品说明计划书](product-plan.pdf)，按表单填写[GitHub 公有仓库](https://github.com/PinelliaCSU/MindLens)及[可在线播放的 96 秒演示](https://pinelliacsu.github.io/MindLens/)。
+4. 项目图片使用[横版封面](cover.png)和[方形图标](icon.png)。核对本人声明后提交。
 
-短片跟随一名拿到录用机会的应届生，随后演示自提问题。公开视频与开源仓库均为选交，尚无公开链接，对应字段留空。[演示成片](demo.mp4) · [字幕](demo.srt)
+如需直接上传文件，可用[12 月 5 日提交版 MP4](release/demo.mp4)、[中文字幕](release/demo.srt)及[详细项目介绍](project-introduction.md)。12 月 3 日的[118 秒原实录](demo.mp4)保留了饭盒题的实时结果和缓存对照。

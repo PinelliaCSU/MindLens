@@ -1,5 +1,13 @@
 # 见异 MindLens · 项目状态
 
+## 12 月 5 日 · 提交材料与 GitHub 公开发布
+
+CodeRunZH 的[GitHub 公有仓库](https://github.com/PinelliaCSU/MindLens)和[演示播放页](https://pinelliacsu.github.io/MindLens/)已开放。提交字段包含公网作品、仓库和视频三个地址。[详细项目介绍](../submission/project-introduction.md)、[16:9 封面](../submission/cover.png)和[方形图标](../submission/icon.png)已整理。赛事表单仍待参赛者核对本人声明后提交。
+
+北京时间 12:45，从未登录的魔搭公开页重录了 96 秒演示，包含毕业条件切换、答主材料核对和实时通勤选车题。实时部分 10.05 秒取得 7 条材料，0 条观点通过复核。12 月 3 日完成的 118 秒实录单独保留。两版各有独立字幕和录制记录。[本次视频](../submission/release/demo.mp4) · [本次检查点](../submission/release/demo-rehearsal.json)
+
+本轮执行 `npm run typecheck`、`npm test`、`npm run build`、`npm run check:secrets`，35 项测试通过。公开源码在无项目密钥的独立工作树中完成 `npm ci --offline --no-audit --no-fund` 和生产构建。魔搭桌面和手机回放、受控故障恢复、GitHub Pages 桌面和手机实际播放已走查。[本轮验收](ACCEPTANCE.md) · [最终提交清单](../submission/FINAL_CHECKLIST.md)
+
 ## 12 月 3 日 · 毕业机会与读研选择
 
 **12:22，部署和参赛材料均已复验，可在开放后提交。** 最终公开修订 `2057eab8c4459ea048d72e9c8f5190f2e1b13590` 已恢复 Running。第二次发布期间出现 120 秒等待超时，恢复后再次从公开作品页完成桌面、手机、失败恢复、证据和真实检索。最终版已改为准确描述本次系统能核对出的范围。已达到停止扩展的条件。[完整验收与限制](ACCEPTANCE.md) · [提交清单](../submission/FINAL_CHECKLIST.md)

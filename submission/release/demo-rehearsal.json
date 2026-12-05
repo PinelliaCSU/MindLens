@@ -1,0 +1,145 @@
+{
+  "recordedAtBeijing": "2026-12-05 12:45:49",
+  "publicEntry": "https://modelscope.cn/studios/pinelliaZH/mindlens-coderunzh-47e657",
+  "browser": "chrome",
+  "modes": [
+    "replay",
+    "live"
+  ],
+  "checkpoints": [
+    {
+      "seconds": 0.19,
+      "action": "首页的真实毕业案例",
+      "detail": {
+        "question": "大学毕业后，应该直接工作还是继续读研？"
+      }
+    },
+    {
+      "seconds": 6.14,
+      "action": "进入真实回放，读取起始处境",
+      "detail": {
+        "mode": "replay",
+        "sourceSetId": "reviewed-c27468103848941873",
+        "choice": "招聘明确要求硕士",
+        "sourceCount": 2
+      }
+    },
+    {
+      "seconds": 13.08,
+      "action": "同一组来源上的第一次判断变化",
+      "detail": {
+        "beforeChoice": "招聘明确要求硕士",
+        "afterChoice": "只知道招聘看重项目经验",
+        "claim": "核实手里的工作能否积累相关项目经验",
+        "before": "暂不能判断",
+        "after": "更值得参考",
+        "reason": "项目经验关系到下一次求职，值得先问清这份工作能让你做什么。答主把机会合适、经验能积累作为尽早入行的前提，是否接下仍待核实。",
+        "sourceSetId": "reviewed-c27468103848941873"
+      }
+    },
+    {
+      "seconds": 21.54,
+      "action": "从变化打开对应知乎依据",
+      "detail": {
+        "sourceId": "s-0ef9d9140b76aaeca9",
+        "evidenceId": "p-0ef9d9140b76aaeca9",
+        "author": "不严肃的导员",
+        "title": "马上毕业了,考研重要还是找工作重要? - 知乎",
+        "scope": "paraphrase"
+      }
+    },
+    {
+      "seconds": 30.19,
+      "action": "读取团队对知乎摘要的转述",
+      "detail": {
+        "sourceId": "s-0ef9d9140b76aaeca9",
+        "fragmentKind": "paraphrase"
+      }
+    },
+    {
+      "seconds": 40.17,
+      "action": "核对剩余事实",
+      "detail": {
+        "remainingQuestions": [
+          "入职后会负责哪个项目？做的事与目标岗位相关吗？"
+        ]
+      }
+    },
+    {
+      "seconds": 50.22,
+      "action": "保留知乎原始链接",
+      "detail": {
+        "host": "www.zhihu.com",
+        "attributionPreserved": true
+      }
+    },
+    {
+      "seconds": 60.29,
+      "action": "输入自己的非预置问题",
+      "detail": {
+        "question": "每天上班通勤十公里，选折叠自行车还是普通自行车合适？"
+      }
+    },
+    {
+      "seconds": 76.21,
+      "action": "非预置问题返回",
+      "detail": {
+        "question": "每天上班通勤十公里，选折叠自行车还是普通自行车合适？",
+        "mode": "live",
+        "stages": [
+          "search",
+          "analyze",
+          "verify"
+        ],
+        "secondsToResult": 10.05,
+        "sourceSetId": "set-bb47cd54a68974384d",
+        "sources": 7,
+        "claims": 0,
+        "conditions": 0
+      }
+    },
+    {
+      "seconds": 79.52,
+      "action": "非预置问题核对检索范围",
+      "detail": {
+        "sourceId": "s-0310f6d67cdba868a2",
+        "kind": "summary"
+      }
+    },
+    {
+      "seconds": 88,
+      "action": "结尾回看本片已核实的项目职责问题",
+      "detail": {
+        "editorialReprise": true,
+        "remainingQuestions": [
+          "入职后会负责哪个项目？做的事与目标岗位相关吗？"
+        ]
+      }
+    }
+  ],
+  "timingNote": "录制采用开发者操作，分镜留有阅读停顿。页面就绪等待单列；镜头时间不能作为用户研究数据。",
+  "applicationOrigin": "https://pinelliazh-mindlens-coderunzh-47e657.ms.show",
+  "captureSurface": "魔搭作品页内的实际应用窗口",
+  "pageReadySeconds": 4.59,
+  "durationSeconds": 96,
+  "resolution": [
+    1600,
+    900
+  ],
+  "streams": [
+    {
+      "codec_name": "h264",
+      "width": 1600,
+      "height": 900,
+      "avg_frame_rate": "25/1",
+      "duration": "96.000000"
+    },
+    {
+      "codec_name": "aac",
+      "avg_frame_rate": "0/0",
+      "duration": "96.000000"
+    }
+  ],
+  "videoSha256": "bee5889eb5a12cf60a99dc6a36520ace4effebbc3f1d033d3bb09883e148fed3",
+  "captions": 11
+}

@@ -11,6 +11,10 @@
 创作工具：Codex、Next.js、React、TypeScript、Zod、Playwright、FFmpeg；接入知乎搜索和知乎直答。
 
 公网体验链接：https://modelscope.cn/studios/pinelliaZH/mindlens-coderunzh-47e657
-开源仓库链接：（选交，尚未公开）
-公开视频链接：（选交，已录制，尚未发布）
+GitHub 公有仓库：https://github.com/PinelliaCSU/MindLens
+公开视频链接：https://pinelliacsu.github.io/MindLens/
 产品说明计划书：product-plan.pdf
+详细项目介绍：project-introduction.md
+项目封面：cover.png（1920 × 1080）
+项目图标：icon.png（1024 × 1024）
+演示视频文件：release/demo.mp4（96 秒，中文配音和字幕）

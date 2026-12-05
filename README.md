@@ -1,6 +1,10 @@
 # 见异 MindLens
 
+![见异 MindLens 项目封面，展示毕业案例中的条件选择和判断变化。](submission/cover.png)
+
 一个中文观点探索工作台。输入一个有取舍的问题，沿着检索摘要比较不同建议，再改变自身条件，查看哪条建议的依据更贴近眼前处境。每个观点都保留通往材料的入口。
+
+[在线播放 96 秒中文演示](https://pinelliacsu.github.io/MindLens/) · [详细项目介绍](submission/project-introduction.md) · [计划书 PDF](submission/product-plan.pdf) · [提交封面](submission/cover.png) · [项目图标](submission/icon.png)
 
 **[见异 MindLens · 魔搭公开创空间](https://modelscope.cn/studios/pinelliaZH/mindlens-coderunzh-47e657)**。2026 年 12 月 3 日，禁用代理、未登录的 Chrome 从该地址提交新问题并完成实时分析、条件调整和站内证据查看。知乎原页在本次匿名访问中返回 HTTP 403。
 
