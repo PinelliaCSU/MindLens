@@ -1,0 +1,155 @@
+{
+  "question": "大学毕业后，应该直接工作还是继续读研？",
+  "scenarioTitle": "毕业拿到工作机会，该接下这份工作，还是继续读研？",
+  "sourceSetId": "reviewed-c27468103848941873",
+  "sources": [
+    {
+      "id": "s-5ce1076684e35fc051",
+      "provider": "知乎搜索",
+      "title": "马上毕业了,考研重要还是找工作重要? - 知乎",
+      "url": "https://www.zhihu.com/question/2098518930415473125/answer/2108472686691276792?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "author": "老哥聊技术",
+      "retrievedAt": "2026-12-03T02:02:58.409Z",
+      "contentKind": "paraphrase",
+      "text": "答主建议直接核对目标岗位的招聘要求。如果岗位把研究生学历设为入场条件，补足学历会影响能否获得面试；另一些岗位更看重实际交付。"
+    },
+    {
+      "id": "s-0ef9d9140b76aaeca9",
+      "provider": "知乎搜索",
+      "title": "马上毕业了,考研重要还是找工作重要? - 知乎",
+      "url": "https://www.zhihu.com/question/2098518930415473125/answer/2102327885138749393?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "author": "不严肃的导员",
+      "retrievedAt": "2026-12-03T02:02:58.409Z",
+      "contentKind": "paraphrase",
+      "text": "另一位答主把岗位性质与工作机会放在一起考虑：经验能长期积累、且手上有质量合适的机会时，尽早入行有其理由。仓促接受一个缺乏成长空间的岗位也有代价。"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "p-5ce1076684e35fc051",
+      "sourceId": "s-5ce1076684e35fc051",
+      "text": "答主建议直接核对目标岗位的招聘要求。如果岗位把研究生学历设为入场条件，补足学历会影响能否获得面试；另一些岗位更看重实际交付。",
+      "kind": "paraphrase"
+    },
+    {
+      "id": "p-0ef9d9140b76aaeca9",
+      "sourceId": "s-0ef9d9140b76aaeca9",
+      "text": "另一位答主把岗位性质与工作机会放在一起考虑：经验能长期积累、且手上有质量合适的机会时，尽早入行有其理由。仓促接受一个缺乏成长空间的岗位也有代价。",
+      "kind": "paraphrase"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "把读研作为满足目标岗位学历门槛的一条路",
+      "rationale": "当学历写进准入条件，求职者首先要判断自己能否进入筛选环节。",
+      "evidenceIds": [
+        "p-5ce1076684e35fc051"
+      ],
+      "conditions": [
+        {
+          "text": "目标岗位确实设有学历要求",
+          "kind": "explicit"
+        }
+      ],
+      "limitations": "部分岗位的例子不能推广到整个行业，需查看当前招聘说明。"
+    },
+    {
+      "id": "c2",
+      "statement": "核实手里的工作能否积累相关项目经验",
+      "rationale": "在重视经验的岗位上，入职后的项目经历可能很有价值，同时要看工作内容是否让人继续成长。",
+      "evidenceIds": [
+        "p-0ef9d9140b76aaeca9"
+      ],
+      "conditions": [
+        {
+          "text": "答主考虑尽早入行的前提是经验能持续积累，手里的机会也合适",
+          "kind": "explicit"
+        }
+      ],
+      "limitations": "摘要无法证明任何一份具体录用意向都能带来成长。"
+    }
+  ],
+  "summary": "老哥聊技术建议先查进面试的学历门槛。不严肃的导员还要看手里的工作能让你做什么。这两位答主各自回答了决定中的一步。",
+  "disagreements": [],
+  "conditionDefinitions": [
+    {
+      "id": "d1",
+      "label": "你从目标岗位的招聘信息里确认了什么？",
+      "options": [
+        {
+          "id": "o1",
+          "label": "招聘明确要求硕士",
+          "outcomes": [
+            {
+              "claimId": "c1",
+              "before": "未设个人条件",
+              "after": "更值得参考",
+              "reason": "老哥聊技术提到，有些岗位把硕士学历列为面试门槛。目标岗位写明这一点时，读研可能改变你能否进入筛选。",
+              "evidenceIds": [
+                "p-5ce1076684e35fc051"
+              ],
+              "assumptions": [
+                "招聘信息真实、当前有效。"
+              ],
+              "remainingQuestions": [
+                "目标单位是否接受其他等效资格？"
+              ]
+            },
+            {
+              "claimId": "c2",
+              "before": "未设个人条件",
+              "after": "暂不能判断",
+              "reason": "只知道学历门槛，还看不出这份工作的项目经历对目标岗位有多重要。",
+              "evidenceIds": [
+                "p-0ef9d9140b76aaeca9"
+              ],
+              "assumptions": [],
+              "remainingQuestions": [
+                "现有工作机会与目标岗位是否为同一类岗位？"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "o2",
+          "label": "只知道招聘看重项目经验",
+          "outcomes": [
+            {
+              "claimId": "c1",
+              "before": "未设个人条件",
+              "after": "暂不能判断",
+              "reason": "招聘重视项目经验，也可能同时要求硕士。还要查最低学历，才能判断为了获得面试资格是否需要读研。",
+              "evidenceIds": [
+                "p-5ce1076684e35fc051"
+              ],
+              "assumptions": [],
+              "remainingQuestions": [
+                "近期招聘说明有没有写最低学历？"
+              ]
+            },
+            {
+              "claimId": "c2",
+              "before": "未设个人条件",
+              "after": "更值得参考",
+              "reason": "项目经验关系到下一次求职，值得先问清这份工作能让你做什么。答主把机会合适、经验能积累作为尽早入行的前提，是否接下仍待核实。",
+              "evidenceIds": [
+                "p-0ef9d9140b76aaeca9"
+              ],
+              "assumptions": [],
+              "remainingQuestions": [
+                "入职后会负责哪个项目？做的事与目标岗位相关吗？"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "coverageLimits": [
+    "选自当次真实检索。所列材料为经复核的团队转述，点击来源可查看原帖。",
+    "这些个人经验没有给出对照试验，也无法代表所有人的经历。"
+  ],
+  "generatedAt": "2026-12-03T02:03:03.730Z",
+  "mode": "replay"
+}

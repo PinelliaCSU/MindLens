@@ -1,0 +1,13 @@
+.env*
+.git
+.next
+.vercel
+.netlify
+.wrangler
+.local
+node_modules
+tmp
+logs
+*.log
+submission
+test-results

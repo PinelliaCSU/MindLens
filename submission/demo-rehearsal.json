@@ -1,0 +1,180 @@
+{
+  "recordedAtBeijing": "2026-12-03 12:13:17",
+  "publicEntry": "https://modelscope.cn/studios/pinelliaZH/mindlens-coderunzh-47e657",
+  "applicationOrigin": "https://pinelliazh-mindlens-coderunzh-47e657.ms.show",
+  "browser": "chrome",
+  "network": "no-proxy-server",
+  "captureSurface": "魔搭作品页内的实际应用窗口",
+  "modes": [
+    "replay",
+    "live",
+    "cache"
+  ],
+  "timingNote": "北京时间。检查点取自成片中首次出现相应画面的时间，包括阅读留白。实际请求秒数另记。上游等待片段压缩，结尾复用本次录制中已出现的毕业案例画面。页面可操作与平台启动等待见独立公网验收。",
+  "checkpoints": [
+    {
+      "seconds": 0,
+      "action": "首页的真实毕业案例",
+      "detail": {
+        "question": "大学毕业后，应该直接工作还是继续读研？"
+      }
+    },
+    {
+      "seconds": 5.7,
+      "action": "进入真实回放，读取起始处境",
+      "detail": {
+        "mode": "replay",
+        "sourceSetId": "reviewed-c27468103848941873",
+        "choice": "招聘明确要求硕士",
+        "sourceCount": 2
+      }
+    },
+    {
+      "seconds": 12.58,
+      "action": "同一组来源上的第一次判断变化",
+      "detail": {
+        "beforeChoice": "招聘明确要求硕士",
+        "afterChoice": "只知道招聘看重项目经验",
+        "claim": "核实手里的工作能否积累相关项目经验",
+        "before": "暂不能判断",
+        "after": "更值得参考",
+        "reason": "项目经验关系到下一次求职，值得先问清这份工作能让你做什么。答主把机会合适、经验能积累作为尽早入行的前提，是否接下仍待核实。",
+        "sourceSetId": "reviewed-c27468103848941873"
+      }
+    },
+    {
+      "seconds": 21.6,
+      "action": "从变化打开对应知乎依据",
+      "detail": {
+        "sourceId": "s-0ef9d9140b76aaeca9",
+        "evidenceId": "p-0ef9d9140b76aaeca9",
+        "author": "不严肃的导员",
+        "title": "马上毕业了,考研重要还是找工作重要? - 知乎",
+        "scope": "paraphrase"
+      }
+    },
+    {
+      "seconds": 30,
+      "action": "读取团队对知乎摘要的转述",
+      "detail": {
+        "sourceId": "s-0ef9d9140b76aaeca9",
+        "fragmentKind": "paraphrase"
+      }
+    },
+    {
+      "seconds": 40,
+      "action": "核对剩余事实",
+      "detail": {
+        "remainingQuestions": [
+          "入职后会负责哪个项目？做的事与目标岗位相关吗？"
+        ]
+      }
+    },
+    {
+      "seconds": 50.27,
+      "action": "指向知乎原始链接",
+      "detail": {
+        "host": "www.zhihu.com"
+      }
+    },
+    {
+      "seconds": 60.8,
+      "action": "输入自己的非预置问题",
+      "detail": {
+        "question": "上班带饭，办公室有微波炉和没有微波炉时，保温饭盒和普通玻璃饭盒怎么选？"
+      }
+    },
+    {
+      "seconds": 72,
+      "action": "非预置问题返回",
+      "detail": {
+        "question": "上班带饭，办公室有微波炉和没有微波炉时，保温饭盒和普通玻璃饭盒怎么选？",
+        "mode": "live",
+        "stages": [
+          "search",
+          "analyze",
+          "verify"
+        ],
+        "secondsToResult": 12.27,
+        "sourceSetId": "set-0fba50709bdccd60ff",
+        "sources": 7,
+        "claims": 2,
+        "conditions": 0
+      }
+    },
+    {
+      "seconds": 79.53,
+      "action": "非预置问题核对依据",
+      "detail": {
+        "title": "上班带饭,用哪种饭盒比较好? - 知乎",
+        "scope": "用于分析的摘要依据",
+        "claim": "这位分享者认为，公司有微波炉时，优先选耐高温的玻璃饭盒。"
+      }
+    },
+    {
+      "seconds": 86,
+      "action": "开发者复核同批材料中漏掉的条件",
+      "detail": {
+        "sourceSetId": "set-0fba50709bdccd60ff",
+        "sourceId": "s-826502ebdca65f5de1",
+        "title": "打工人每天都带什么饭上班? - 知乎",
+        "author": "雨过天晴",
+        "url": "https://www.zhihu.com/question/2110373874152101495/answer/2111093463366353803?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "kind": "编辑插页 · 摘要转述"
+      }
+    },
+    {
+      "seconds": 95.22,
+      "action": "非预置问题返回",
+      "detail": {
+        "question": "上班带饭，办公室有微波炉和没有微波炉时，保温饭盒和普通玻璃饭盒怎么选？",
+        "mode": "cache",
+        "stages": [],
+        "secondsToResult": 0.6,
+        "sourceSetId": "set-0fba50709bdccd60ff",
+        "sources": 7,
+        "claims": 2,
+        "conditions": 0
+      }
+    },
+    {
+      "seconds": 102,
+      "action": "确认重复提交使用的模式",
+      "detail": {
+        "mode": "cache",
+        "sourceSetId": "set-0fba50709bdccd60ff"
+      }
+    },
+    {
+      "seconds": 110,
+      "action": "结尾回看本片已经展示的项目职责问题",
+      "detail": {
+        "editorialReprise": true,
+        "remainingQuestions": [
+          "入职后会负责哪个项目？做的事与目标岗位相关吗？"
+        ]
+      }
+    }
+  ],
+  "durationSeconds": 118,
+  "resolution": [
+    1600,
+    900
+  ],
+  "streams": [
+    {
+      "codec_name": "h264",
+      "width": 1600,
+      "height": 900,
+      "avg_frame_rate": "25/1",
+      "duration": "118.000000"
+    },
+    {
+      "codec_name": "aac",
+      "avg_frame_rate": "0/0",
+      "duration": "118.000000"
+    }
+  ],
+  "videoSha256": "b31148cc0f347dfca1b5345427501019f98d2bd98a8652d77e3d41c21491ad0e",
+  "captions": 14
+}

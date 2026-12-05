@@ -1,0 +1,213 @@
+{
+  "question": "初学编程，应该先系统学基础，还是直接做项目？",
+  "sourceSetId": "reviewed-b33a8a57f882f04f58",
+  "sources": [
+    {
+      "id": "s-a30ea4bf1c649e6eb1",
+      "provider": "知乎搜索",
+      "title": "工科学习究竟应该“先做”还是“先学”? - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/2090130469291664225?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "author": "LeoLGC",
+      "retrievedAt": "2026-12-03T02:01:20.054Z",
+      "contentKind": "paraphrase",
+      "text": "作者举了嵌入式开发的例子：有准备时间，可以先学推进项目所需的少量基础。如果时间不够，文中允许直接启动一个小项目，再围绕实际卡住的地方学习。"
+    },
+    {
+      "id": "s-67ca3659df8651abda",
+      "provider": "知乎搜索",
+      "title": "学编程时,是先系统学理论,还是边做项目边补知识? - 知乎",
+      "url": "https://www.zhihu.com/question/2080251945407739459/answer/2080305646709298178?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "author": "农夫鸡腿有点柴",
+      "retrievedAt": "2026-12-03T02:01:20.054Z",
+      "contentKind": "paraphrase",
+      "text": "这位答主把理论课和项目练习排在同一轮学习里：完成一块内容后，用一个相关项目把它练一遍。"
+    },
+    {
+      "id": "s-650e321d2ce9210584",
+      "provider": "知乎搜索",
+      "title": "如何自学计算机编程? - 知乎",
+      "url": "https://www.zhihu.com/question/28354731/answer/2018749407827338479?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "author": "啦啦啦啦",
+      "retrievedAt": "2026-12-03T02:01:20.054Z",
+      "contentKind": "paraphrase",
+      "text": "这份自学分享建议先想清想做什么，再选学习内容。不同的具体方向可能需要不同的学习路线。"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "p-a30ea4bf1c649e6eb1",
+      "sourceId": "s-a30ea4bf1c649e6eb1",
+      "text": "作者举了嵌入式开发的例子：有准备时间，可以先学推进项目所需的少量基础。如果时间不够，文中允许直接启动一个小项目，再围绕实际卡住的地方学习。",
+      "kind": "paraphrase"
+    },
+    {
+      "id": "p-67ca3659df8651abda",
+      "sourceId": "s-67ca3659df8651abda",
+      "text": "这位答主把理论课和项目练习排在同一轮学习里：完成一块内容后，用一个相关项目把它练一遍。",
+      "kind": "paraphrase"
+    },
+    {
+      "id": "p-650e321d2ce9210584",
+      "sourceId": "s-650e321d2ce9210584",
+      "text": "这份自学分享建议先想清想做什么，再选学习内容。不同的具体方向可能需要不同的学习路线。",
+      "kind": "paraphrase"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "为第一个项目留一点准备时间",
+      "rationale": "先辨认目前最需要的基础，再用一个小项目检验准备是否足够。",
+      "evidenceIds": [
+        "p-a30ea4bf1c649e6eb1"
+      ],
+      "conditions": [
+        {
+          "text": "起步前能够留出准备时间",
+          "kind": "explicit"
+        }
+      ],
+      "limitations": "这份工程学习经验没有给所有初学者划定统一的准备时长。"
+    },
+    {
+      "id": "c2",
+      "statement": "把每个学完的模块变成一次项目练习",
+      "rationale": "在同一个学习周期里安排理论与动手环节，可以给刚学的模块一个使用场景。",
+      "evidenceIds": [
+        "p-67ca3659df8651abda"
+      ],
+      "conditions": [
+        {
+          "text": "已经学完一个可练习的模块",
+          "kind": "explicit"
+        }
+      ],
+      "limitations": "材料没有比较不同项目大小产生的学习效果。"
+    },
+    {
+      "id": "c3",
+      "statement": "根据要做的东西选择学习路线",
+      "rationale": "先明确目标，才能判断哪些内容现在最需要学。",
+      "evidenceIds": [
+        "p-650e321d2ce9210584"
+      ],
+      "conditions": [
+        {
+          "text": "有可以说清的学习方向",
+          "kind": "explicit"
+        }
+      ],
+      "limitations": "摘要没有说明如何判断选定目标适合自己的能力。"
+    }
+  ],
+  "summary": "几份分享都把动手练习放进学习过程。区别在于第一步怎么安排：能先准备多久，以及每学完一块知识后，何时用项目练习。",
+  "disagreements": [],
+  "conditionDefinitions": [
+    {
+      "id": "d1",
+      "label": "开始第一个小项目前，你有时间先补基础吗？",
+      "options": [
+        {
+          "id": "o1",
+          "label": "有时间先补基础",
+          "outcomes": [
+            {
+              "claimId": "c1",
+              "before": "未设个人条件",
+              "after": "更值得参考",
+              "reason": "工程学习分享明确给出了先备齐必要知识的路径。这项准备可以直接排进现有时间。",
+              "evidenceIds": [
+                "p-a30ea4bf1c649e6eb1"
+              ],
+              "assumptions": [
+                "需要的基础能够围绕一个小项目界定。"
+              ],
+              "remainingQuestions": [
+                "第一个项目实际依赖哪项知识？"
+              ]
+            },
+            {
+              "claimId": "c2",
+              "before": "未设个人条件",
+              "after": "暂不能判断",
+              "reason": "模块后接练习这一建议取决于模块进度，仅知道可用时间还不能判断。",
+              "evidenceIds": [
+                "p-67ca3659df8651abda"
+              ],
+              "assumptions": [],
+              "remainingQuestions": [
+                "现在已经学完哪些内容？"
+              ]
+            },
+            {
+              "claimId": "c3",
+              "before": "未设个人条件",
+              "after": "暂不能判断",
+              "reason": "这份分享讨论目标如何影响路线，未说明准备时间会改变这一判断。",
+              "evidenceIds": [
+                "p-650e321d2ce9210584"
+              ],
+              "assumptions": [],
+              "remainingQuestions": [
+                "你想完成的具体作品是什么？"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "o2",
+          "label": "时间只够先跑项目",
+          "outcomes": [
+            {
+              "claimId": "c1",
+              "before": "未设个人条件",
+              "after": "参考价值降低",
+              "reason": "原分享专门为准备时间不足留了例外：可以先启动小项目，到遇见具体障碍时再补学。",
+              "evidenceIds": [
+                "p-a30ea4bf1c649e6eb1"
+              ],
+              "assumptions": [
+                "可以选择足够小、能独立启动的项目。"
+              ],
+              "remainingQuestions": [
+                "启动项目之前是否仍有不可跳过的技能？"
+              ]
+            },
+            {
+              "claimId": "c2",
+              "before": "未设个人条件",
+              "after": "暂不能判断",
+              "reason": "时间紧不能说明已经学完一个模块，现有材料不足以建议改变练习节奏。",
+              "evidenceIds": [
+                "p-67ca3659df8651abda"
+              ],
+              "assumptions": [],
+              "remainingQuestions": [
+                "是否已经有能够用于项目的基础模块？"
+              ]
+            },
+            {
+              "claimId": "c3",
+              "before": "未设个人条件",
+              "after": "暂不能判断",
+              "reason": "材料支持按目标选路线，未比较时间宽裕与紧张时该做法的差别。",
+              "evidenceIds": [
+                "p-650e321d2ce9210584"
+              ],
+              "assumptions": [],
+              "remainingQuestions": [
+                "你是否已经选定学习方向？"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "coverageLimits": [
+    "选自当次真实检索。所列材料为经复核的团队转述，点击来源可查看原帖。",
+    "这些个人经验没有给出对照试验，也无法代表所有人的经历。"
+  ],
+  "generatedAt": "2026-12-03T02:01:26.204Z",
+  "mode": "replay"
+}
